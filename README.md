@@ -40,18 +40,6 @@ Security & data
 - The repository gitignore excludes `data/` to avoid committing sensitive logs. Add a `.gitkeep` if you need an empty folder tracked.
 - Keep your API key in environment variables; do NOT commit `.env` files.
 
-Git: initialize and push
-
-```bash
-git init
-git add .
-git commit -m "Initial commit"
-git branch -M main
-# create a repository on GitHub then:
-git remote add origin git@github.com:YOUR_USERNAME/YOUR_REPO.git
-git push -u origin main
-```
-
 License
 
 This project is available under the MIT License. See `LICENSE`.
